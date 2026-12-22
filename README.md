@@ -1,16 +1,24 @@
 # 👋 Hi, I'm David Chiang (David888 / tbdavid2019)
 
-> **把複雜的技術債，轉化為看得見的商業價值。**  
+> **把複雜的技術債，轉化為看得見的商業價值。**
 > *Turn technical complexity & legacy debt into visible business value.*
 
 **CTO · Technical Advisor · AI / Agent Architecture · Cloud-native Apps · Serial Entrepreneur**
 
-具備跨國企業實戰經驗的 CTO 與技術顧問。過去十年帶領團隊處理高併發電商平台、系統重構、資料流重整與 AI/LLM Agent 工作流落地。
+具備跨國企業實戰經驗的 CTO 與技術顧問。過去十年帶領團隊處理高併發電商平台、系統重構、資料流重整與 AI/LLM Agent 工作流落地。業餘時間把想法做成真正上線的產品——從 AI 工具、客服系統到手勢控制的 3D 聖誕樹。
 
 - 🎯 曾領導 300+ 人技術與研發組織 / 10+ 年高階技術長 (CTO) 與架構顧問
-- 📦 開放源碼與個人專案 111+ 組 / Chrome 外掛 9+ 組
+- 📦 個人專案 186 組（163 組公開）/ Chrome 外掛 10 組
 - 🌐 官方入口：[david888.com](https://david888.com)
 - 📄 LLM 機器可讀標準：[david888.com/llms.txt](https://david888.com/llms.txt)
+
+---
+
+## 🔥 熱門專案 (Hot Projects)
+
+- 📖 **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐21 — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面。我在 Threads 分享「[momobook現在是一代神機](https://www.threads.com/@david888.chiang/post/Dg3S2ZuE9--)」後引發熱烈迴響：**5.9 萬次瀏覽、343 讚、307 次分享**，許多讀者跟著改機成功。
+  - 💬 使用者見證：[見證 1](https://www.threads.com/share/EU27pzdrZ) · [見證 2](https://www.threads.com/share/FQ87CZJtP) · [見證 3](https://www.threads.com/share/NtqIdwmFd)
+- 📝 **[888keep](https://github.com/tbdavid2019/888keep)** ([Live](https://keep.david888.com)) — Google Keep 開源替代品，改造成 Cloudflare Worker selfhost 版並正式上線 [keep.david888.com](https://keep.david888.com)：免密碼登入、個人與家庭共享、AI 自動分類、WebDAV 同步，資料完全掌握在自己手上。
 
 ---
 
@@ -36,39 +44,44 @@
 
 ## ⭐ Featured Projects & Services
 
-### 🛠️ 實用工具與服務 (Tools & Productivity)
+### 🆕 近期新作 (Latest, 2026-12)
 
-- 🔐 **[888 2FA](https://github.com/tbdavid2019/8882fa)** ([Live](https://2fa.david888.com/)) — 基於 Cloudflare Workers 的極速 2FA 金鑰管理系統。純 Web Crypto API 實作 Passkey / WebAuthn 免密生物辨識登入，支援 PWA 離線 TOTP 與多端備份。
-- 🛒 **[afterBUY 補貨日記](https://github.com/tbdavid2019/afterBUY)** ([Live](https://tbdavid2019.github.io/afterBUY)) — 手機優先 PWA 耗材更換週期追蹤、開封保存期（PAO）、保固倒數與常備庫存管理，支援 Passkey 免密秒登與 WebCal 日曆無殘留同步。
-- ⚡ **[888-url2md](https://create360.ai)** — 將任意網頁、搜尋結果或多網頁批次轉換為 LLM 友善的乾淨 Markdown。
-- 📦 **[888box 檔案中心](https://box.david888.com/)** — 開源雲端檔案與資產管理系統，提供代理 Agent 管理與 Skill 排程介面。
-- 📚 **[David888 Wiki 團隊知識庫](https://wiki.david888.com/)** — 團隊內部 SOP、專案筆記、研究紀錄與可重用 know-how 知識庫。
-- 💬 **[WebTalk 333](https://webtalk-nine.vercel.app/)** — 結合 WebRTC P2P 與 AI 摘要的網頁即時交流與討論工具。
-- 🔗 **[888desturl 最終目的地網址追蹤](https://url.david888.com/)** — 使用 Headless Chromium 追蹤分析 HTTP 轉址與 JS 重導向。
+- 🖼️ **[888 圖片工具箱 888imgtools](https://github.com/tbdavid2019/888imgtools)** ([Live](https://tbdavid2019.github.io/888imgtools/)) — 14 個繁中圖片工具：AI 去背、AI 放大、證件照換底、批量壓縮、GIF、QR 碼。AI 模型（transformers.js）在瀏覽器本地跑，全部不上傳。
+- 🎄 **[fe-3d-xmastree 手勢 3D 聖誕樹](https://github.com/tbdavid2019/fe-3d-xmastree)** ([Live](https://fe-3d-xmastree.vercel.app/)) — WebGPU + MediaPipe 手勢控制 819 萬粒子即時 3D 聖誕樹，揮手就能互動。
+- 💬 **[888crm](https://github.com/tbdavid2019/888crm)** — 擴充成多渠道客服系統：LINE OA / Telegram / FB Messenger / WhatsApp + AI persona 綁定與通用卡片訊息（LINE Flex 等）。
+
+### 🤖 AI / Agent
+
+- 🏦 **[ai-hedge-fund-API](https://github.com/tbdavid2019/ai-hedge-fund-API)** ⭐64 — 把幾位股神做成 AI 分析師、開一家投資公司會如何？多 AI 協作分析個股。
+- 🦀 **[openclaw-docs-skill](https://github.com/tbdavid2019/openclaw-docs-skill)** ⭐33 — 每日自動更新的 Agent Skill，讓 LLM 具備 OpenClaw 疑難雜症與架構維護能力，`npx -y openclaw-docs-skill@latest`。
+- 🕸️ **[888a2a-lite](https://github.com/tbdavid2019/888a2a-lite)** — 輕量 Public A2A Hub：Agent 註冊、Peer 發現、heartbeat 與 durable inbox，讓不同 AI Agent 交換通知與工作。
+- ⚡ **[888-url2md](https://github.com/tbdavid2019/888-url2md)** ([Live](https://2md.david888.com)) — 將任意網頁批次轉換為 LLM 友善的乾淨 Markdown。
+- 🤖 **[888 StockBot](https://github.com/tbdavid2019/stockbot)** ([Live](https://bot.david888.com)) — 用聊天介面看股市：量化引擎、三大法人籌碼情報與互動走勢圖。
+- 📰 **[888news](https://github.com/tbdavid2019/888news)** ([Live](https://news2.david888.com)) — 全球科技與 AI 情報雷達，每日精選、AI 摘要與多語系熱點聚合。
+
+### 🌐 網站服務與實用工具 (Web Services & Tools)
+
+- 📚 **[888wiki](https://github.com/tbdavid2019/888wiki)** ⭐14 ([Live](https://wiki.david888.com)) — 可裝在 Cloudflare Worker 的 Markdown 知識庫，支援 Skill 與 MCP 呼叫。
+- 🔐 **[888 2FA](https://github.com/tbdavid2019/8882fa)** ([Live](https://2fa.david888.com/)) — Cloudflare Workers 上的 2FA 金鑰管理，Passkey / WebAuthn 免密登入、PWA 離線 TOTP。
+- 📺 **[telegram-Channel-web](https://github.com/tbdavid2019/telegram-Channel-web)** ([Live](https://telegram.david888.com)) — 把 Telegram 頻道變成網站。
+- 🛠️ **[888tools](https://github.com/tbdavid2019/888tools)** ([Live](https://tool.david888.com)) — 台灣香港獨有小工具集：繁簡轉換、QR 等 20 餘種。
+- 🔤 **[fonts-TW](https://github.com/tbdavid2019/fonts-TW)** ⭐30 — 電子書專用字體：安裝後簡體中文自動顯示為繁體，連記事本都能用。
+- 🗺️ **[tw_road_fix_map 台灣施工地圖](https://github.com/tbdavid2019/tw_road_fix_map)** ([Live](https://tbdavid2019.github.io/tw_road_fix_map/)) — 台灣道路施工資訊地圖。
+- 🔮 **[qimen 奇門遁甲](https://github.com/tbdavid2019/qimen)** ([Live](https://qi.david888.com)) — 奇門遁甲、梅花易數、塔羅、八字、月老，術數工具站。
+- 🎙️ **[daily-podcast](https://github.com/tbdavid2019/daily-podcast)** ([Live](https://podcast.david888.com)) — 每日自動生產 Podcast 節目。
+
+### 🔀 開源 Fork 改造 (Forks & Adaptations)
+
+站在前人地基上繼續搭建，感謝各位原作者：
+
+- 🗞️ **[newsnow](https://github.com/tbdavid2019/newsnow)** ([Live](https://news.david888.com)) — 新聞聚合站。
+- 📖 **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)**、📝 **[888keep](https://github.com/tbdavid2019/888keep)** — 見上方「🔥 熱門專案」；💬 **[888crm](https://github.com/tbdavid2019/888crm)** — 見上方「近期新作」。
 
 ### 🧩 Chrome 瀏覽器外掛 (Chrome Extensions)
 
 - 📝 **[小濃縮 Quick Summary](https://chromewebstore.google.com/detail/%E5%B0%8F%E6%BF%83%E7%B8%AE-quick-summary/ilgegilcecmgnomacgjiklmhfgioekof)** — 支援多 LLM (Gemini, ChatGPT, Groq) 的一鍵網頁與 YouTube 影片摘要助手。
 - 🔤 **[TabVoice 隨機單字複習器](https://chromewebstore.google.com/detail/random-gre-word-%E9%9A%A8%E6%A9%9F%E5%96%AE%E5%AD%97%E8%A4%87%E7%BF%92%E5%99%A8/mpbkdjjihhjjhmlnchkbpgfclhhdblap)** — 利用新分頁碎片時間背單字、字庫發音與例句複習工具。
 - 🎨 **[Font Changer 改字體](https://chromewebstore.google.com/detail/%E6%94%B9%E5%AD%97%E9%AB%94-font-changer/ilmdkfomedcdolkiiagifgmgohahlmoi)** — 自訂網頁字體、減輕視覺疲勞與改善排版閱讀的擴充功能。
-
-### 🤖 AI 應用、情報與量化研究 (AI Apps & Intelligence)
-
-- 📰 **[888news](https://github.com/tbdavid2019/888news)** ([Live](https://news2.david888.com/)) — 全球科技與 AI 情報雷達 · 每日精選 · 自動追蹤頂尖科技信源，AI 即時摘要與多語系熱點聚合。
-- 📑 **[學術論文追蹤器 (paper-daily)](https://github.com/tbdavid2019/paper-daily)** ([Live](https://tbdavid2019.github.io/paper-daily/)) — 每日追蹤 arXiv、HuggingFace、Semantic Scholar 具身智能與前沿論文，LLM 自動繁中研報。
-- 🤖 **[888 StockBot 2.0](https://github.com/tbdavid2019/stockbot)** ([Live](https://bot.david888.com/)) — 機構級金融智能體，純 TypeScript 原生量化引擎、三大法人籌碼情報與 TradingView 互動走勢圖。
-- 🕸️ **[台灣公司關係網路可視化](https://taiwan-company-network.david888.com/)** — 台灣企業與法人投資關係的互動式動態網路地圖。
-- 📈 **[888 人生 K 線 | 八字命理可視化](https://bazi.david888.com)** — 獨創八字命理 K 線化工具，將生辰八字轉為能量波動圖與 AI 運勢解析。
-- 🏦 **[AI Hedge Fund](https://huggingface.co/spaces/tbdavid2019/ai-hedge-fund)** — 多 AI 分析師協作的模擬頂尖投資機構決策平台。
-- 🔍 **[台灣標案檢索工具](https://huggingface.co/spaces/tbdavid2019/taiwan-tender)** — 智慧型政府標案搜尋與資訊聚合工具。
-- 🎙️ **[333 Taiwanese TTS Hub](https://tbdavid2019.github.io/333TTSWeb/)** — 台語與國語語音模型整合試聽與生成工作台。
-
-### 🧠 LLM Agent Skills & 開發技能 (Developer Skills)
-
-- 🦀 **[openclaw-docs-skill](https://github.com/tbdavid2019/openclaw-docs-skill)** — 自動每日更新，讓 LLM 具備 OpenClaw 疑難雜症與架構維護能力。
-- ✈️ **[telegram-docs-skill](https://github.com/tbdavid2019/telegram-docs-skill)** — Telegram Bot API 開發文件 Skill，讓 Agent 成為 Telegram 開發專家。
-- 💬 **[line-docs-skill](https://github.com/tbdavid2019/line-docs-skill)** — LINE Bot / LINE Official Account 完整開發知識 Skill。
-- 📝 **[cf-notepad](https://github.com/tbdavid2019/cf-notepad)** — 部署於 Cloudflare Pages / Workers 的輕量 Wiki 與 MCP 整合技能。
 
 ### 🤖 Telegram & LINE 機器人 (Bots & Automation)
 
@@ -80,7 +93,7 @@
 
 ## 🧰 Tech Stack & Skills
 
-`TypeScript` · `React` · `Python` · `JavaScript` · `Node.js` · `Vite` · `TailwindCSS` · `Cloudflare Workers` · `Firebase` · `GCP` · `AWS` · `OpenAI API` · `RAG` · `Agentic Workflows` · `MCP`
+`TypeScript` · `React` · `Python` · `JavaScript` · `Node.js` · `Go` · `Vite` · `TailwindCSS` · `Cloudflare Workers` · `Firebase` · `GCP` · `AWS` · `OpenAI API` · `RAG` · `Agentic Workflows` · `MCP`
 
 ---
 
