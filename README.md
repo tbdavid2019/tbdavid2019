@@ -18,7 +18,7 @@
 具備跨國企業實戰經驗的 CTO 與技術顧問。過去十年帶領團隊處理高併發電商平台、系統重構、資料流重整與 AI/LLM Agent 工作流落地。業餘時間把想法做成真正上線的產品——從 AI 工具、客服系統到手勢控制的 3D 聖誕樹。
 
 - 🎯 曾領導 300+ 人技術與研發組織 / 10+ 年高階技術長 (CTO) 與架構顧問
-- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->163<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->252<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->5,836<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
+- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->163<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->252<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->5,843<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
 
 ---
 
@@ -42,10 +42,10 @@
 <!-- RECENT_REPOS:START -->
 | 專案 | 語言 | 更新日期 | 簡介 |
 |---|---:|---:|---|
-| **[fe-3d-xmastree](https://github.com/tbdavid2019/fe-3d-xmastree)** | `TypeScript` | `2026-12-22` | WebGPU + MediaPipe 手勢控制 819 萬粒子即時 3D 聖誕樹 |
-| **[888keep](https://github.com/tbdavid2019/888keep)** | `TypeScript` | `2026-12-22` | Google Keep 開源替代品，Cloudflare Worker selfhost 版 |
-| **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐21 | `Kotlin` | `2026-12-21` | momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面 |
-| **[stockbot](https://github.com/tbdavid2019/stockbot)** | `TypeScript` | `2026-12-21` | 用聊天介面看股市：量化引擎、三大法人籌碼情報與互動走勢圖 |
+| **[ai-hedge-fund-API](https://github.com/tbdavid2019/ai-hedge-fund-API)** ⭐64 | `Python` | `2026-12-23` | 如果把幾位股神做成AI 開一家投資公司會如何？世界級分析師一起分析個股 https://hedgeapi.afpicapital.com/sk… |
+| **[telegram-bot-stock2](https://github.com/tbdavid2019/telegram-bot-stock2)** ⭐12 | `Python` | `2026-12-23` | 美股台股機器人 可以查詢個股資訊 預測個股未來。示範帳號如下，歡迎使用 t.me/oli_billion_bot |
+| **[stockbot](https://github.com/tbdavid2019/stockbot)** ⭐1 | `TypeScript` | `2026-12-23` | 直接用聊天介面看股市資訊 bot.david888.com |
+| **[888keep](https://github.com/tbdavid2019/888keep)** | `TypeScript` | `2026-12-23` | 可以在 cloudflare 上運行的 Google keep 替代品 |
 <!-- RECENT_REPOS:END -->
 
 ---
