@@ -8,7 +8,7 @@
 具備跨國企業實戰經驗的 CTO 與技術顧問。過去十年帶領團隊處理高併發電商平台、系統重構、資料流重整與 AI/LLM Agent 工作流落地。業餘時間把想法做成真正上線的產品——從 AI 工具、客服系統到手勢控制的 3D 聖誕樹。
 
 - 🎯 曾領導 300+ 人技術與研發組織 / 10+ 年高階技術長 (CTO) 與架構顧問
-- 📦 個人專案 186 組（163 組公開）/ Chrome 外掛 10 組
+- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->163<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->252<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->5,836<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
 - 🌐 官方入口：[david888.com](https://david888.com)
 - 📄 LLM 機器可讀標準：[david888.com/llms.txt](https://david888.com/llms.txt)
 
@@ -16,7 +16,7 @@
 
 ## 🔥 熱門專案 (Hot Projects)
 
-- 📖 **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐21 — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面。我在 Threads 分享「[momobook現在是一代神機](https://www.threads.com/@david888.chiang/post/Dg3S2ZuE9--)」後引發熱烈迴響：**5.9 萬次瀏覽、343 讚、307 次分享**，許多讀者跟著改機成功。
+- 📖 **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐<!-- STAT:STAR:moobook-888-launcher -->21<!-- /STAT:STAR:moobook-888-launcher --> — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面。我在 Threads 分享「[momobook現在是一代神機](https://www.threads.com/@david888.chiang/post/Dg3S2ZuE9--)」後引發熱烈迴響：**5.9 萬次瀏覽、343 讚、307 次分享**，許多讀者跟著改機成功。
   - 💬 使用者見證：[見證 1](https://www.threads.com/share/EU27pzdrZ) · [見證 2](https://www.threads.com/share/FQ87CZJtP) · [見證 3](https://www.threads.com/share/NtqIdwmFd)
 - 📝 **[888keep](https://github.com/tbdavid2019/888keep)** ([Live](https://keep.david888.com)) — Google Keep 開源替代品，改造成 Cloudflare Worker selfhost 版並正式上線 [keep.david888.com](https://keep.david888.com)：免密碼登入、個人與家庭共享、AI 自動分類、WebDAV 同步，資料完全掌握在自己手上。
 
@@ -52,8 +52,8 @@
 
 ### 🤖 AI / Agent
 
-- 🏦 **[ai-hedge-fund-API](https://github.com/tbdavid2019/ai-hedge-fund-API)** ⭐64 — 把幾位股神做成 AI 分析師、開一家投資公司會如何？多 AI 協作分析個股。
-- 🦀 **[openclaw-docs-skill](https://github.com/tbdavid2019/openclaw-docs-skill)** ⭐33 — 每日自動更新的 Agent Skill，讓 LLM 具備 OpenClaw 疑難雜症與架構維護能力，`npx -y openclaw-docs-skill@latest`。
+- 🏦 **[ai-hedge-fund-API](https://github.com/tbdavid2019/ai-hedge-fund-API)** ⭐<!-- STAT:STAR:ai-hedge-fund-API -->64<!-- /STAT:STAR:ai-hedge-fund-API --> — 把幾位股神做成 AI 分析師、開一家投資公司會如何？多 AI 協作分析個股。
+- 🦀 **[openclaw-docs-skill](https://github.com/tbdavid2019/openclaw-docs-skill)** ⭐<!-- STAT:STAR:openclaw-docs-skill -->33<!-- /STAT:STAR:openclaw-docs-skill --> — 每日自動更新的 Agent Skill，讓 LLM 具備 OpenClaw 疑難雜症與架構維護能力，`npx -y openclaw-docs-skill@latest`。
 - 🕸️ **[888a2a-lite](https://github.com/tbdavid2019/888a2a-lite)** — 輕量 Public A2A Hub：Agent 註冊、Peer 發現、heartbeat 與 durable inbox，讓不同 AI Agent 交換通知與工作。
 - ⚡ **[888-url2md](https://github.com/tbdavid2019/888-url2md)** ([Live](https://2md.david888.com)) — 將任意網頁批次轉換為 LLM 友善的乾淨 Markdown。
 - 🤖 **[888 StockBot](https://github.com/tbdavid2019/stockbot)** ([Live](https://bot.david888.com)) — 用聊天介面看股市：量化引擎、三大法人籌碼情報與互動走勢圖。
@@ -61,11 +61,11 @@
 
 ### 🌐 網站服務與實用工具 (Web Services & Tools)
 
-- 📚 **[888wiki](https://github.com/tbdavid2019/888wiki)** ⭐14 ([Live](https://wiki.david888.com)) — 可裝在 Cloudflare Worker 的 Markdown 知識庫，支援 Skill 與 MCP 呼叫。
+- 📚 **[888wiki](https://github.com/tbdavid2019/888wiki)** ⭐<!-- STAT:STAR:888wiki -->14<!-- /STAT:STAR:888wiki --> ([Live](https://wiki.david888.com)) — 可裝在 Cloudflare Worker 的 Markdown 知識庫，支援 Skill 與 MCP 呼叫。
 - 🔐 **[888 2FA](https://github.com/tbdavid2019/8882fa)** ([Live](https://2fa.david888.com/)) — Cloudflare Workers 上的 2FA 金鑰管理，Passkey / WebAuthn 免密登入、PWA 離線 TOTP。
 - 📺 **[telegram-Channel-web](https://github.com/tbdavid2019/telegram-Channel-web)** ([Live](https://telegram.david888.com)) — 把 Telegram 頻道變成網站。
 - 🛠️ **[888tools](https://github.com/tbdavid2019/888tools)** ([Live](https://tool.david888.com)) — 台灣香港獨有小工具集：繁簡轉換、QR 等 20 餘種。
-- 🔤 **[fonts-TW](https://github.com/tbdavid2019/fonts-TW)** ⭐30 — 電子書專用字體：安裝後簡體中文自動顯示為繁體，連記事本都能用。
+- 🔤 **[fonts-TW](https://github.com/tbdavid2019/fonts-TW)** ⭐<!-- STAT:STAR:fonts-TW -->30<!-- /STAT:STAR:fonts-TW --> — 電子書專用字體：安裝後簡體中文自動顯示為繁體，連記事本都能用。
 - 🗺️ **[tw_road_fix_map 台灣施工地圖](https://github.com/tbdavid2019/tw_road_fix_map)** ([Live](https://tbdavid2019.github.io/tw_road_fix_map/)) — 台灣道路施工資訊地圖。
 - 🔮 **[qimen 奇門遁甲](https://github.com/tbdavid2019/qimen)** ([Live](https://qi.david888.com)) — 奇門遁甲、梅花易數、塔羅、八字、月老，術數工具站。
 - 🎙️ **[daily-podcast](https://github.com/tbdavid2019/daily-podcast)** ([Live](https://podcast.david888.com)) — 每日自動生產 Podcast 節目。
