@@ -1,5 +1,15 @@
 # 👋 Hi, I'm David Chiang (David888 / tbdavid2019)
 
+<p align="left">
+  <a href="https://david888.com"><img src="https://img.shields.io/badge/Portfolio-david888.com-FFB010?style=flat-square&logo=googlechrome&logoColor=2B251A&labelColor=17324D" alt="david888.com" /></a>
+  <a href="https://david888.com/llms.txt"><img src="https://img.shields.io/badge/LLM-llms.txt-17324D?style=flat-square&logo=openai&logoColor=FFB010" alt="llms.txt" /></a>
+  <a href="https://www.linkedin.com/in/david11111/"><img src="https://img.shields.io/badge/LinkedIn-david11111-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.threads.com/@david888.chiang"><img src="https://img.shields.io/badge/Threads-@david888.chiang-000000?style=flat-square&logo=threads&logoColor=white" alt="Threads" /></a>
+  <a href="https://blog.david888.com"><img src="https://img.shields.io/badge/Blog-blog.david888.com-A9471D?style=flat-square&logo=rss&logoColor=white" alt="Blog" /></a>
+  <a href="https://player.soundon.fm/p/david777/"><img src="https://img.shields.io/badge/Podcast-商業報告-17324D?style=flat-square&logo=applepodcasts&logoColor=FFB010" alt="Podcast" /></a>
+  <a href="mailto:104@david888.com"><img src="https://img.shields.io/badge/Contact-104@david888.com-1B5329?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
 > **把複雜的技術債，轉化為看得見的商業價值。**
 > *Turn technical complexity & legacy debt into visible business value.*
 
@@ -9,85 +19,94 @@
 
 - 🎯 曾領導 300+ 人技術與研發組織 / 10+ 年高階技術長 (CTO) 與架構顧問
 - 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->163<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->252<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->5,836<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
-- 🌐 官方入口：[david888.com](https://david888.com)
-- 📄 LLM 機器可讀標準：[david888.com/llms.txt](https://david888.com/llms.txt)
-
----
-
-## 🔥 熱門專案 (Hot Projects)
-
-- 📖 **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐<!-- STAT:STAR:moobook-888-launcher -->21<!-- /STAT:STAR:moobook-888-launcher --> — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面。我在 Threads 分享「[momobook現在是一代神機](https://www.threads.com/@david888.chiang/post/Dg3S2ZuE9--)」後引發熱烈迴響：**5.9 萬次瀏覽、343 讚、307 次分享**，許多讀者跟著改機成功。
-  - 💬 使用者見證：[見證 1](https://www.threads.com/share/EU27pzdrZ) · [見證 2](https://www.threads.com/share/FQ87CZJtP) · [見證 3](https://www.threads.com/share/NtqIdwmFd)
-- 📝 **[888keep](https://github.com/tbdavid2019/888keep)** ([Live](https://keep.david888.com)) — Google Keep 開源替代品，改造成 Cloudflare Worker selfhost 版並正式上線 [keep.david888.com](https://keep.david888.com)：免密碼登入、個人與家庭共享、AI 自動分類、WebDAV 同步，資料完全掌握在自己手上。
 
 ---
 
 ## 📊 GitHub Activity
 
-統計卡片由我的 [github-status](https://github.com/tbdavid2019/github-status) 專案每日自動同步。
+統計卡片由 [github-status](https://github.com/tbdavid2019/github-status) 每日靜態生成，首頁數據與下方近期更新自動同步。
 
 <p align="center">
   <a href="https://github.com/tbdavid2019/github-status">
-    <img src="https://raw.githubusercontent.com/tbdavid2019/github-status/main/generated/status.gif" alt="tbdavid2019 GitHub status" width="720" />
+    <img src="https://raw.githubusercontent.com/tbdavid2019/github-status/main/generated/status.gif" alt="tbdavid2019 GitHub status" width="760" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tbdavid2019/github-status/main/generated/languages.svg" alt="tbdavid2019 top languages" width="720" />
+  <img src="https://raw.githubusercontent.com/tbdavid2019/github-status/main/generated/languages.svg" alt="tbdavid2019 top languages" width="49%" />
+  <img src="https://raw.githubusercontent.com/tbdavid2019/github-status/main/generated/top-repos.svg" alt="tbdavid2019 top repositories" width="49%" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tbdavid2019/github-status/main/generated/top-repos.svg" alt="tbdavid2019 top repositories" width="720" />
-</p>
+### ⚡ 最近更新 (Auto-synced)
+
+<!-- RECENT_REPOS:START -->
+| 專案 | 語言 | 更新日期 | 簡介 |
+|---|---:|---:|---|
+| **[fe-3d-xmastree](https://github.com/tbdavid2019/fe-3d-xmastree)** | `TypeScript` | `2026-12-22` | WebGPU + MediaPipe 手勢控制 819 萬粒子即時 3D 聖誕樹 |
+| **[888keep](https://github.com/tbdavid2019/888keep)** | `TypeScript` | `2026-12-22` | Google Keep 開源替代品，Cloudflare Worker selfhost 版 |
+| **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐21 | `Kotlin` | `2026-12-21` | momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面 |
+| **[stockbot](https://github.com/tbdavid2019/stockbot)** | `TypeScript` | `2026-12-21` | 用聊天介面看股市：量化引擎、三大法人籌碼情報與互動走勢圖 |
+<!-- RECENT_REPOS:END -->
+
+---
+
+## 🔥 熱門代表作 (Hot Projects)
+
+- 📖 **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐<!-- STAT:STAR:moobook-888-launcher -->21<!-- /STAT:STAR:moobook-888-launcher --> *(Fork 改造)* — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面。在 Threads 分享「[momobook現在是一代神機](https://www.threads.com/@david888.chiang/post/Dg3S2ZuE9--)」引發熱烈迴響：**5.9 萬次瀏覽、343 讚、307 次分享**（見證：[1](https://www.threads.com/share/EU27pzdrZ) · [2](https://www.threads.com/share/FQ87CZJtP) · [3](https://www.threads.com/share/NtqIdwmFd)）。
+- 📝 **[888keep](https://github.com/tbdavid2019/888keep)** ([Live](https://keep.david888.com)) *(Fork 改造)* — Google Keep 開源替代品，改造成 Cloudflare Worker selfhost 版：免密碼登入、個人與家庭共享、AI 自動分類、WebDAV 同步，資料完全掌握在自己手上。
 
 ---
 
 ## ⭐ Featured Projects & Services
 
-### 🆕 近期新作 (Latest, 2026-12)
+### 🆕 近期焦點作品 (Recent Highlights)
 
 - 🖼️ **[888 圖片工具箱 888imgtools](https://github.com/tbdavid2019/888imgtools)** ([Live](https://tbdavid2019.github.io/888imgtools/)) — 14 個繁中圖片工具：AI 去背、AI 放大、證件照換底、批量壓縮、GIF、QR 碼。AI 模型（transformers.js）在瀏覽器本地跑，全部不上傳。
 - 🎄 **[fe-3d-xmastree 手勢 3D 聖誕樹](https://github.com/tbdavid2019/fe-3d-xmastree)** ([Live](https://fe-3d-xmastree.vercel.app/)) — WebGPU + MediaPipe 手勢控制 819 萬粒子即時 3D 聖誕樹，揮手就能互動。
-- 💬 **[888crm](https://github.com/tbdavid2019/888crm)** — 擴充成多渠道客服系統：LINE OA / Telegram / FB Messenger / WhatsApp + AI persona 綁定與通用卡片訊息（LINE Flex 等）。
+- 💬 **[888crm](https://github.com/tbdavid2019/888crm)** *(Fork 改造)* — 多渠道客服系統：LINE OA / Telegram / FB Messenger / WhatsApp + AI persona 綁定與通用卡片訊息（LINE Flex 等）。
 
 ### 🤖 AI / Agent
 
-- 🏦 **[ai-hedge-fund-API](https://github.com/tbdavid2019/ai-hedge-fund-API)** ⭐<!-- STAT:STAR:ai-hedge-fund-API -->64<!-- /STAT:STAR:ai-hedge-fund-API --> — 把幾位股神做成 AI 分析師、開一家投資公司會如何？多 AI 協作分析個股。
-- 🦀 **[openclaw-docs-skill](https://github.com/tbdavid2019/openclaw-docs-skill)** ⭐<!-- STAT:STAR:openclaw-docs-skill -->33<!-- /STAT:STAR:openclaw-docs-skill --> — 每日自動更新的 Agent Skill，讓 LLM 具備 OpenClaw 疑難雜症與架構維護能力，`npx -y openclaw-docs-skill@latest`。
-- 🕸️ **[888a2a-lite](https://github.com/tbdavid2019/888a2a-lite)** — 輕量 Public A2A Hub：Agent 註冊、Peer 發現、heartbeat 與 durable inbox，讓不同 AI Agent 交換通知與工作。
-- ⚡ **[888-url2md](https://github.com/tbdavid2019/888-url2md)** ([Live](https://2md.david888.com)) — 將任意網頁批次轉換為 LLM 友善的乾淨 Markdown。
-- 🤖 **[888 StockBot](https://github.com/tbdavid2019/stockbot)** ([Live](https://bot.david888.com)) — 用聊天介面看股市：量化引擎、三大法人籌碼情報與互動走勢圖。
-- 📰 **[888news](https://github.com/tbdavid2019/888news)** ([Live](https://news2.david888.com)) — 全球科技與 AI 情報雷達，每日精選、AI 摘要與多語系熱點聚合。
+| 專案 | 說明 | 入口 |
+|---|---|---|
+| **[ai-hedge-fund-API](https://github.com/tbdavid2019/ai-hedge-fund-API)** ⭐<!-- STAT:STAR:ai-hedge-fund-API -->64<!-- /STAT:STAR:ai-hedge-fund-API --> | 把幾位股神做成 AI 分析師、多 AI 協作分析個股 | [Repo](https://github.com/tbdavid2019/ai-hedge-fund-API) |
+| **[openclaw-docs-skill](https://github.com/tbdavid2019/openclaw-docs-skill)** ⭐<!-- STAT:STAR:openclaw-docs-skill -->33<!-- /STAT:STAR:openclaw-docs-skill --> | 每日自動更新的 Agent Skill（`npx -y openclaw-docs-skill@latest`） | [Repo](https://github.com/tbdavid2019/openclaw-docs-skill) |
+| **[888a2a-lite](https://github.com/tbdavid2019/888a2a-lite)** | 輕量 Public A2A Hub：Agent 註冊、Peer 發現、heartbeat 與 durable inbox | [Repo](https://github.com/tbdavid2019/888a2a-lite) |
+| **[888-url2md](https://github.com/tbdavid2019/888-url2md)** | 將任意網頁批次轉換為 LLM 友善的乾淨 Markdown | [2md.david888.com](https://2md.david888.com) |
+| **[888 StockBot](https://github.com/tbdavid2019/stockbot)** | 用聊天介面看股市：量化引擎、三大法人籌碼情報與互動走勢圖 | [bot.david888.com](https://bot.david888.com) |
+| **[888news](https://github.com/tbdavid2019/888news)** | 全球科技與 AI 情報雷達，每日精選、AI 摘要與多語系熱點聚合 | [news2.david888.com](https://news2.david888.com) |
 
 ### 🌐 網站服務與實用工具 (Web Services & Tools)
 
-- 📚 **[888wiki](https://github.com/tbdavid2019/888wiki)** ⭐<!-- STAT:STAR:888wiki -->14<!-- /STAT:STAR:888wiki --> ([Live](https://wiki.david888.com)) — 可裝在 Cloudflare Worker 的 Markdown 知識庫，支援 Skill 與 MCP 呼叫。
-- 🔐 **[888 2FA](https://github.com/tbdavid2019/8882fa)** ([Live](https://2fa.david888.com/)) — Cloudflare Workers 上的 2FA 金鑰管理，Passkey / WebAuthn 免密登入、PWA 離線 TOTP。
-- 📺 **[telegram-Channel-web](https://github.com/tbdavid2019/telegram-Channel-web)** ([Live](https://telegram.david888.com)) — 把 Telegram 頻道變成網站。
-- 🛠️ **[888tools](https://github.com/tbdavid2019/888tools)** ([Live](https://tool.david888.com)) — 台灣香港獨有小工具集：繁簡轉換、QR 等 20 餘種。
-- 🔤 **[fonts-TW](https://github.com/tbdavid2019/fonts-TW)** ⭐<!-- STAT:STAR:fonts-TW -->30<!-- /STAT:STAR:fonts-TW --> — 電子書專用字體：安裝後簡體中文自動顯示為繁體，連記事本都能用。
-- 🗺️ **[tw_road_fix_map 台灣施工地圖](https://github.com/tbdavid2019/tw_road_fix_map)** ([Live](https://tbdavid2019.github.io/tw_road_fix_map/)) — 台灣道路施工資訊地圖。
-- 🔮 **[qimen 奇門遁甲](https://github.com/tbdavid2019/qimen)** ([Live](https://qi.david888.com)) — 奇門遁甲、梅花易數、塔羅、八字、月老，術數工具站。
-- 🎙️ **[daily-podcast](https://github.com/tbdavid2019/daily-podcast)** ([Live](https://podcast.david888.com)) — 每日自動生產 Podcast 節目。
+| 專案 | 說明 | 入口 |
+|---|---|---|
+| **[fonts-TW](https://github.com/tbdavid2019/fonts-TW)** ⭐<!-- STAT:STAR:fonts-TW -->30<!-- /STAT:STAR:fonts-TW --> | 電子書專用字體：安裝後簡體中文自動顯示為繁體，連記事本都能用 | [Repo](https://github.com/tbdavid2019/fonts-TW) |
+| **[888wiki](https://github.com/tbdavid2019/888wiki)** ⭐<!-- STAT:STAR:888wiki -->14<!-- /STAT:STAR:888wiki --> | 可裝在 Cloudflare Worker 的 Markdown 知識庫，支援 Skill 與 MCP 呼叫 | [wiki.david888.com](https://wiki.david888.com) |
+| **[github-status](https://github.com/tbdavid2019/github-status)** | 不用架 server、不會破圖的靜態 GitHub 統計卡（Actions 每日產出） | [Repo](https://github.com/tbdavid2019/github-status) |
+| **[888 2FA](https://github.com/tbdavid2019/8882fa)** | Cloudflare Workers 上的 2FA 金鑰管理，Passkey 免密登入、PWA 離線 TOTP | [2fa.david888.com](https://2fa.david888.com/) |
+| **[888tools](https://github.com/tbdavid2019/888tools)** | 台灣香港獨有小工具集：繁簡轉換、QR 等 20 餘種 | [tool.david888.com](https://tool.david888.com) |
+| **[telegram-Channel-web](https://github.com/tbdavid2019/telegram-Channel-web)** | 把 Telegram 頻道變成網站 | [telegram.david888.com](https://telegram.david888.com) |
+| **[tw_road_fix_map](https://github.com/tbdavid2019/tw_road_fix_map)** | 台灣道路施工資訊地圖 | [Live](https://tbdavid2019.github.io/tw_road_fix_map/) |
+| **[qimen 奇門遁甲](https://github.com/tbdavid2019/qimen)** | 奇門遁甲、梅花易數、塔羅、八字、月老，術數工具站 | [qi.david888.com](https://qi.david888.com) |
+| **[daily-podcast](https://github.com/tbdavid2019/daily-podcast)** | 每日自動生產 Podcast 節目 | [podcast.david888.com](https://podcast.david888.com) |
+| **[newsnow](https://github.com/tbdavid2019/newsnow)** *(Fork 改造)* | 新聞聚合站 | [news.david888.com](https://news.david888.com) |
 
-### 🔀 開源 Fork 改造 (Forks & Adaptations)
+<details>
+<summary><strong>🧩 Chrome 瀏覽器外掛 (3) & 🤖 Telegram / LINE 機器人 (3) — 點擊展開</strong></summary>
 
-站在前人地基上繼續搭建，感謝各位原作者：
-
-- 🗞️ **[newsnow](https://github.com/tbdavid2019/newsnow)** ([Live](https://news.david888.com)) — 新聞聚合站。
-- 📖 **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)**、📝 **[888keep](https://github.com/tbdavid2019/888keep)** — 見上方「🔥 熱門專案」；💬 **[888crm](https://github.com/tbdavid2019/888crm)** — 見上方「近期新作」。
-
-### 🧩 Chrome 瀏覽器外掛 (Chrome Extensions)
+#### 🧩 Chrome 瀏覽器外掛 (Chrome Extensions)
 
 - 📝 **[小濃縮 Quick Summary](https://chromewebstore.google.com/detail/%E5%B0%8F%E6%BF%83%E7%B8%AE-quick-summary/ilgegilcecmgnomacgjiklmhfgioekof)** — 支援多 LLM (Gemini, ChatGPT, Groq) 的一鍵網頁與 YouTube 影片摘要助手。
 - 🔤 **[TabVoice 隨機單字複習器](https://chromewebstore.google.com/detail/random-gre-word-%E9%9A%A8%E6%A9%9F%E5%96%AE%E5%AD%97%E8%A4%87%E7%BF%92%E5%99%A8/mpbkdjjihhjjhmlnchkbpgfclhhdblap)** — 利用新分頁碎片時間背單字、字庫發音與例句複習工具。
 - 🎨 **[Font Changer 改字體](https://chromewebstore.google.com/detail/%E6%94%B9%E5%AD%97%E9%AB%94-font-changer/ilmdkfomedcdolkiiagifgmgohahlmoi)** — 自訂網頁字體、減輕視覺疲勞與改善排版閱讀的擴充功能。
 
-### 🤖 Telegram & LINE 機器人 (Bots & Automation)
+#### 🤖 Telegram & LINE 機器人 (Bots & Automation)
 
 - 📈 **[Telegram: 股靈精怪 Stock Bot](https://t.me/oli_billion_bot)** — Telegram 股票情報、指標分析與投資新聞機器人。
 - 📄 **[Oli Summary 總結王](https://t.me/quantaar_bot)** — Telegram 文章、長文與新聞 AI 濃縮摘要機器人。
 - 💬 **[LINE 小濃縮](https://line.me/R/ti/p/@032trcev)** — 面向台灣使用情境的 LINE OA 網頁與內容摘要助手。
+
+</details>
 
 ---
 
@@ -99,12 +118,4 @@
 
 ## 📬 Connect & Follow
 
-- 🌐 **Portfolio**: [david888.com](https://david888.com)
-- 📄 **llms.txt**: [david888.com/llms.txt](https://david888.com/llms.txt)
-- 💼 **LinkedIn**: [david11111](https://www.linkedin.com/in/david11111/)
-- 📝 **Blog**: [blog.david888.com](https://blog.david888.com)
-- 🎧 **Podcast**: [DAVID888商業報告 (SoundOn)](https://player.soundon.fm/p/david777/)
-- 🎥 **YouTube**: [DAVID888 Daily 每日放送](https://www.youtube.com/playlist?list=PL9BjVCfbuO_FZyuKIns2PaydrQ-d6ZAfI)
-- 🧵 **Threads**: [@david888.chiang](https://www.threads.com/@david888.chiang)
-- 📚 **Team Wiki**: [wiki.david888.com](https://wiki.david888.com)
-- ✉️ **Contact**: 台北 / 高雄 可合作 (`104@david888.com`)
+🌐 [david888.com](https://david888.com) · 📄 [llms.txt](https://david888.com/llms.txt) · 💼 [LinkedIn](https://www.linkedin.com/in/david11111/) · 📝 [Blog](https://blog.david888.com) · 🎧 [Podcast](https://player.soundon.fm/p/david777/) · 🎥 [YouTube](https://www.youtube.com/playlist?list=PL9BjVCfbuO_FZyuKIns2PaydrQ-d6ZAfI) · 🧵 [Threads](https://www.threads.com/@david888.chiang) · 📚 [Wiki](https://wiki.david888.com) · ✉️ 台北 / 高雄 可合作 (`104@david888.com`)
