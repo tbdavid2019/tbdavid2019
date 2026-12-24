@@ -18,7 +18,7 @@
 具備跨國企業實戰經驗的 CTO 與技術顧問。過去十年帶領團隊處理高併發電商平台、系統重構、資料流重整與 AI/LLM Agent 工作流落地。業餘時間把想法做成真正上線的產品——從 AI 工具、客服系統到手勢控制的 3D 聖誕樹。
 
 - 🎯 曾領導 300+ 人技術與研發組織 / 10+ 年高階技術長 (CTO) 與架構顧問
-- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->163<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->252<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->5,973<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
+- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->165<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->252<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->6,032<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
 
 ---
 
@@ -42,10 +42,10 @@
 <!-- RECENT_REPOS:START -->
 | 專案 | 語言 | 更新日期 | 簡介 |
 |---|---:|---:|---|
-| **[888news](https://github.com/tbdavid2019/888news)** ⭐1 | `TypeScript` | `2026-12-23` | 全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com |
-| **[888a2a](https://github.com/tbdavid2019/888a2a)** | `Go` | `2026-12-23` | A2A-first human and AI-agent collaboration platform |
-| **[stockbot](https://github.com/tbdavid2019/stockbot)** ⭐1 | `TypeScript` | `2026-12-23` | 直接用聊天介面看股市資訊 bot.david888.com |
-| **[dailyweeklyReport](https://github.com/tbdavid2019/dailyweeklyReport)** | `TypeScript` | `2026-12-23` | The company's daily/weekly report reporting system is hosted on Cloudfl… |
+| **[888news](https://github.com/tbdavid2019/888news)** ⭐1 | `TypeScript` | `2026-12-24` | 全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com |
+| **[pcc-actions-probe](https://github.com/tbdavid2019/pcc-actions-probe)** | `PHP` | `2026-12-24` | Feasibility probe for running Taiwan PCC procurement scraper & upstream… |
+| **[taiwan-tender](https://github.com/tbdavid2019/taiwan-tender)** | `JavaScript` | `2026-12-24` | 台灣政府標案查詢檢索工具 https://tbdavid2019.github.io/taiwan-tender/ |
+| **[8882fa](https://github.com/tbdavid2019/8882fa)** | `JavaScript` | `2026-12-24` | 888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中… |
 <!-- RECENT_REPOS:END -->
 
 ---
