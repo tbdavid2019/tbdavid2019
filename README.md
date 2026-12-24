@@ -75,6 +75,7 @@
 | **[888-url2md](https://github.com/tbdavid2019/888-url2md)** | 將任意網頁批次轉換為 LLM 友善的乾淨 Markdown | [2md.david888.com](https://2md.david888.com) |
 | **[888 StockBot](https://github.com/tbdavid2019/stockbot)** | 用聊天介面看股市：量化引擎、三大法人籌碼情報與互動走勢圖 | [bot.david888.com](https://bot.david888.com) |
 | **[888news](https://github.com/tbdavid2019/888news)** | 全球科技與 AI 情報雷達，每日精選、AI 摘要與多語系熱點聚合 | [news2.david888.com](https://news2.david888.com) |
+| **[paper-daily](https://github.com/tbdavid2019/paper-daily)** | Embodied AI 論文雷達：多來源增量去重、Jev/Clef 雙軌決策篩選與每日自動摘要（含 Agent Skill） | [Live](https://tbdavid2019.github.io/paper-daily/) |
 
 ### 🌐 網站服務與實用工具 (Web Services & Tools)
 
