@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/david11111/"><img src="https://img.shields.io/badge/LinkedIn-david11111-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.threads.com/@david888.chiang"><img src="https://img.shields.io/badge/Threads-@david888.chiang-000000?style=flat-square&logo=threads&logoColor=white" alt="Threads" /></a>
   <a href="https://blog.david888.com"><img src="https://img.shields.io/badge/Blog-blog.david888.com-A9471D?style=flat-square&logo=rss&logoColor=white" alt="Blog" /></a>
-  <a href="https://player.soundon.fm/p/david777/"><img src="https://img.shields.io/badge/Podcast-商業報告-17324D?style=flat-square&logo=applepodcasts&logoColor=FFB010" alt="Podcast" /></a>
+  <a href="https://podcast.david888.com"><img src="https://img.shields.io/badge/Podcast-DAVID888_Daily-17324D?style=flat-square&logo=applepodcasts&logoColor=FFB010" alt="Podcast" /></a>
   <a href="mailto:104@david888.com"><img src="https://img.shields.io/badge/Contact-104@david888.com-1B5329?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -89,7 +89,7 @@
 | **[telegram-Channel-web](https://github.com/tbdavid2019/telegram-Channel-web)** | 把 Telegram 頻道變成網站 | [telegram.david888.com](https://telegram.david888.com) |
 | **[tw_road_fix_map](https://github.com/tbdavid2019/tw_road_fix_map)** | 台灣道路施工資訊地圖 | [Live](https://tbdavid2019.github.io/tw_road_fix_map/) |
 | **[qimen 奇門遁甲](https://github.com/tbdavid2019/qimen)** | 奇門遁甲、梅花易數、塔羅、八字、月老，術數工具站 | [qi.david888.com](https://qi.david888.com) |
-| **[daily-podcast](https://github.com/tbdavid2019/daily-podcast)** | 每日自動生產 Podcast 節目 | [podcast.david888.com](https://podcast.david888.com) |
+| **[daily-podcast](https://github.com/tbdavid2019/daily-podcast)** | 每日 AI 科技新聞雙語 Podcast（DAVID888 Daily 每日放送） | [podcast.david888.com](https://podcast.david888.com) |
 | **[newsnow](https://github.com/tbdavid2019/newsnow)** *(Fork 改造)* | 新聞聚合站 | [news.david888.com](https://news.david888.com) |
 
 <details>
@@ -119,4 +119,4 @@
 
 ## 📬 Connect & Follow
 
-🌐 [david888.com](https://david888.com) · 📄 [llms.txt](https://david888.com/llms.txt) · 💼 [LinkedIn](https://www.linkedin.com/in/david11111/) · 📝 [Blog](https://blog.david888.com) · 🎧 [Podcast](https://player.soundon.fm/p/david777/) · 🎥 [YouTube](https://www.youtube.com/playlist?list=PL9BjVCfbuO_FZyuKIns2PaydrQ-d6ZAfI) · 🧵 [Threads](https://www.threads.com/@david888.chiang) · 📚 [Wiki](https://wiki.david888.com) · ✉️ 台北 / 高雄 可合作 (`104@david888.com`)
+🌐 [david888.com](https://david888.com) · 📄 [llms.txt](https://david888.com/llms.txt) · 💼 [LinkedIn](https://www.linkedin.com/in/david11111/) · 📝 [Blog](https://blog.david888.com) · 🎧 [Podcast](https://podcast.david888.com) · 🎥 [YouTube](https://www.youtube.com/playlist?list=PL9BjVCfbuO_FZyuKIns2PaydrQ-d6ZAfI) · 🧵 [Threads](https://www.threads.com/@david888.chiang) · 📚 [Wiki](https://wiki.david888.com) · ✉️ 台北 / 高雄 可合作 (`104@david888.com`)
