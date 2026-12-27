@@ -18,7 +18,7 @@
 具備跨國企業實戰經驗的 CTO 與技術顧問。過去十年帶領團隊處理高併發電商平台、系統重構、資料流重整與 AI/LLM Agent 工作流落地。業餘時間把想法做成真正上線的產品——從 AI 工具、客服系統到手勢控制的 3D 聖誕樹。
 
 - 🎯 曾領導 300+ 人技術與研發組織 / 10+ 年高階技術長 (CTO) 與架構顧問
-- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->165<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->254<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->6,136<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
+- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->166<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->254<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->6,160<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
 
 ---
 
@@ -42,10 +42,10 @@
 <!-- RECENT_REPOS:START -->
 | 專案 | 語言 | 更新日期 | 簡介 |
 |---|---:|---:|---|
-| **[888GA](https://github.com/tbdavid2019/888GA)** | `TypeScript` | `2026-12-26` | web analytics tool on Cloudflare. |
-| **[mini-taiwan-pulse](https://github.com/tbdavid2019/mini-taiwan-pulse)** | `TypeScript` | `2026-12-26` | 很有趣的 OSINT Taiwan |
-| **[qr-checkin-staff-pwa](https://github.com/tbdavid2019/qr-checkin-staff-pwa)** | `JavaScript` | `2026-12-26` | 跟 qr-checkin-system 配合的員工端掃碼功能PWA |
-| **[888box](https://github.com/tbdavid2019/888box)** | `PHP` | `2026-12-26` | 圖床和影片床－https://box.david888.com |
+| **[888-pigeon-pod](https://github.com/tbdavid2019/888-pigeon-pod)** | `Java` | `2026-12-27` | PigeonPod standalone 888修正版 (with YouTube @handle forHandle fix) |
+| **[tw_road_fix_map](https://github.com/tbdavid2019/tw_road_fix_map)** | `JavaScript` | `2026-12-27` | 台灣施工地圖 |
+| **[8882fa](https://github.com/tbdavid2019/8882fa)** | `JavaScript` | `2026-12-27` | 888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中… |
+| **[taiwan-company-network](https://github.com/tbdavid2019/taiwan-company-network)** | `CSS` | `2026-12-27` | 公司（臺灣）彼此的關係 https://taiwan-company-network.david888.com/ |
 <!-- RECENT_REPOS:END -->
 
 ---
