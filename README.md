@@ -88,6 +88,7 @@
 | **[888tools](https://github.com/tbdavid2019/888tools)** | 台灣香港獨有小工具集：繁簡轉換、QR 等 20 餘種 | [tool.david888.com](https://tool.david888.com) |
 | **[telegram-Channel-web](https://github.com/tbdavid2019/telegram-Channel-web)** | 把 Telegram 頻道變成網站 | [telegram.david888.com](https://telegram.david888.com) |
 | **[tw_road_fix_map](https://github.com/tbdavid2019/tw_road_fix_map)** | 台灣道路施工資訊地圖 | [Live](https://tbdavid2019.github.io/tw_road_fix_map/) |
+| **[taiwan-tender](https://github.com/tbdavid2019/taiwan-tender)** | 台灣政府標案查詢檢索與廠商競爭情報（勝率、底價落點與招標公告） | [taiwan-tender.david888.com](https://taiwan-tender.david888.com/) |
 | **[qimen 奇門遁甲](https://github.com/tbdavid2019/qimen)** | 奇門遁甲、梅花易數、塔羅、八字、月老，術數工具站 | [qi.david888.com](https://qi.david888.com) |
 | **[daily-podcast](https://github.com/tbdavid2019/daily-podcast)** | 每日 AI 科技新聞雙語 Podcast（DAVID888 Daily 每日放送） | [podcast.david888.com](https://podcast.david888.com) |
 | **[newsnow](https://github.com/tbdavid2019/newsnow)** *(Fork 改造)* | 新聞聚合站 | [news.david888.com](https://news.david888.com) |
