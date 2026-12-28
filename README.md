@@ -63,7 +63,7 @@
 
 - 🐦 **[888PigeonPod 鴿子收音機](https://github.com/tbdavid2019/888-pigeon-pod)** ([Live](https://ipod.david888.com)) — 把 YouTube / Bilibili 頻道與播放清單轉成 Podcast RSS，任何 Podcast App 都能聽：公開 RSS 免 API Key、Passkey 無密碼登入、Pocket Casts 整合、AI 標籤與摘要、內建 MCP Server。
 - 🖼️ **[888 圖片工具箱 888imgtools](https://github.com/tbdavid2019/888imgtools)** ([Live](https://tbdavid2019.github.io/888imgtools/)) — 14 個繁中圖片工具：AI 去背、AI 放大、證件照換底、批量壓縮、GIF、QR 碼。AI 模型（transformers.js）在瀏覽器本地跑，全部不上傳。
-- 🎄 **[fe-3d-xmastree 手勢 3D 聖誕樹](https://github.com/tbdavid2019/fe-3d-xmastree)** ([Live](https://fe-3d-xmastree.vercel.app/)) — WebGPU + MediaPipe 手勢控制 819 萬粒子即時 3D 聖誕樹，揮手就能互動。
+- 🎄 **[fe-3d-xmastree 手勢 3D 聖誕樹](https://github.com/tbdavid2019/fe-3d-xmastree)** ([Live](https://fe-3d-xmastree.vercel.app/)) — Three.js WebGL + MediaPipe 手勢控制即時 3D 聖誕樹（約 2,500 粒子＋1,800 裝飾＋5,000 星空），揮手互動、拍照分享。
 - 💬 **[888crm](https://github.com/tbdavid2019/888crm)** *(Fork 改造)* — 多渠道客服系統：LINE OA / Telegram / FB Messenger / WhatsApp + AI persona 綁定與通用卡片訊息（LINE Flex 等）。
 
 ### 🤖 AI / Agent
