@@ -18,7 +18,7 @@
 具備跨國企業實戰經驗的 CTO 與技術顧問。過去十年帶領團隊處理高併發電商平台、系統重構、資料流重整與 AI/LLM Agent 工作流落地。業餘時間把想法做成真正上線的產品——從 AI 工具、客服系統到手勢控制的 3D 聖誕樹。
 
 - 🎯 曾領導 300+ 人技術與研發組織 / 10+ 年高階技術長 (CTO) 與架構顧問
-- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->166<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->255<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->6,240<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
+- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->167<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->257<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->6,311<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
 
 ---
 
@@ -42,17 +42,17 @@
 <!-- RECENT_REPOS:START -->
 | 專案 | 語言 | 更新日期 | 簡介 |
 |---|---:|---:|---|
-| **[tw_road_fix_map](https://github.com/tbdavid2019/tw_road_fix_map)** | `JavaScript` | `2026-12-29` | 台灣施工地圖 |
-| **[888travel](https://github.com/tbdavid2019/888travel)** | `HTML` | `2026-12-29` | Personal travel hub with full Traditional Chinese (繁體中文) & English i18n… |
-| **[openclaw-docs-skill](https://github.com/tbdavid2019/openclaw-docs-skill)** ⭐33 | `Python` | `2026-12-29` | npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症處理的能力。Th… |
-| **[paper-daily](https://github.com/tbdavid2019/paper-daily)** | `Python` | `2026-12-29` | 學術論文追蹤器 https://tbdavid2019.github.io/paper-daily/ |
+| **[888news](https://github.com/tbdavid2019/888news)** ⭐1 | `TypeScript` | `2026-12-30` | 全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com |
+| **[taiwan-tender](https://github.com/tbdavid2019/taiwan-tender)** | `JavaScript` | `2026-12-30` | 台灣政府標案查詢檢索與競爭情報工具 https://taiwan-tender.david888.com/ |
+| **[pcc-actions-probe](https://github.com/tbdavid2019/pcc-actions-probe)** | `PHP` | `2026-12-30` | Feasibility probe for running Taiwan PCC procurement scraper & upstream… |
+| **[tw_road_fix_map](https://github.com/tbdavid2019/tw_road_fix_map)** | `JavaScript` | `2026-12-30` | 台灣施工地圖 |
 <!-- RECENT_REPOS:END -->
 
 ---
 
 ## 🔥 熱門代表作 (Hot Projects)
 
-- 📖 **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐<!-- STAT:STAR:moobook-888-launcher -->24<!-- /STAT:STAR:moobook-888-launcher --> *(Fork 改造)* — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面。在 Threads 分享「[momobook現在是一代神機](https://www.threads.com/@david888.chiang/post/Dg3S2ZuE9--)」引發熱烈迴響：**5.9 萬次瀏覽、343 讚、307 次分享**（見證：[1](https://www.threads.com/share/EU27pzdrZ) · [2](https://www.threads.com/share/FQ87CZJtP) · [3](https://www.threads.com/share/NtqIdwmFd)）。
+- 📖 **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐<!-- STAT:STAR:moobook-888-launcher -->25<!-- /STAT:STAR:moobook-888-launcher --> *(Fork 改造)* — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面。在 Threads 分享「[momobook現在是一代神機](https://www.threads.com/@david888.chiang/post/Dg3S2ZuE9--)」引發熱烈迴響：**5.9 萬次瀏覽、343 讚、307 次分享**（見證：[1](https://www.threads.com/share/EU27pzdrZ) · [2](https://www.threads.com/share/FQ87CZJtP) · [3](https://www.threads.com/share/NtqIdwmFd)）。
 - 📝 **[888keep](https://github.com/tbdavid2019/888keep)** ([Live](https://keep.david888.com)) *(Fork 改造)* — Google Keep 開源替代品，改造成 Cloudflare Worker selfhost 版：免密碼登入、個人與家庭共享、AI 自動分類、WebDAV 同步，資料完全掌握在自己手上。
 
 ---
