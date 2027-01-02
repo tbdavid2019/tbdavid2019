@@ -18,7 +18,7 @@
 具備跨國企業實戰經驗的 CTO 與技術顧問。過去十年帶領團隊處理高併發電商平台、系統重構、資料流重整與 AI/LLM Agent 工作流落地。業餘時間把想法做成真正上線的產品——從 AI 工具、客服系統到手勢控制的 3D 聖誕樹。
 
 - 🎯 曾領導 300+ 人技術與研發組織 / 10+ 年高階技術長 (CTO) 與架構顧問
-- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->167<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->257<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2026<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->6,328<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
+- 📦 公開專案 <!-- STAT:PUBLIC_REPOS -->167<!-- /STAT:PUBLIC_REPOS --> 組 · 累計 <!-- STAT:TOTAL_STARS -->257<!-- /STAT:TOTAL_STARS --> ⭐ · <!-- STAT:CONTRIB_YEAR -->2027<!-- /STAT:CONTRIB_YEAR --> 貢獻 <!-- STAT:TOTAL_CONTRIB -->3<!-- /STAT:TOTAL_CONTRIB --> 次 / Chrome 外掛 10 組
 
 ---
 
@@ -42,10 +42,10 @@
 <!-- RECENT_REPOS:START -->
 | 專案 | 語言 | 更新日期 | 簡介 |
 |---|---:|---:|---|
-| **[pcc-actions-probe](https://github.com/tbdavid2019/pcc-actions-probe)** | `PHP` | `2026-12-31` | Feasibility probe for running Taiwan PCC procurement scraper & upstream… |
-| **[openclaw-docs-skill](https://github.com/tbdavid2019/openclaw-docs-skill)** ⭐33 | `Python` | `2026-12-31` | npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症處理的能力。Th… |
-| **[tw_road_fix_map](https://github.com/tbdavid2019/tw_road_fix_map)** | `JavaScript` | `2026-12-31` | 台灣施工地圖 |
-| **[moobook-888-launcher](https://github.com/tbdavid2019/moobook-888-launcher)** ⭐25 | `Kotlin` | `2026-12-31` | MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面 |
+| **[pcc-actions-probe](https://github.com/tbdavid2019/pcc-actions-probe)** | `PHP` | `2027-01-01` | Feasibility probe for running Taiwan PCC procurement scraper & upstream… |
+| **[tw_road_fix_map](https://github.com/tbdavid2019/tw_road_fix_map)** | `JavaScript` | `2027-01-01` | 台灣施工地圖 |
+| **[openclaw-docs-skill](https://github.com/tbdavid2019/openclaw-docs-skill)** ⭐33 | `Python` | `2027-01-01` | npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症處理的能力。Th… |
+| **[paper-daily](https://github.com/tbdavid2019/paper-daily)** | `Python` | `2027-01-01` | 學術論文追蹤器 https://tbdavid2019.github.io/paper-daily/ |
 <!-- RECENT_REPOS:END -->
 
 ---
